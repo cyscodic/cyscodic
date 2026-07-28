@@ -46,17 +46,4 @@ An AI-driven resume analysis tool. [Live →](https://career-lens-codic.vercel.a
 
 ---
 
-### 🏆 Leadership
-
-Technical Events Coordinator @ Gautam Buddha University (2022–2026) — coordinated IEEE international conferences (MICRO 2026, IC3ECSBHI 2025/2026), tech fests, esports tournaments, and cultural events for 200+ attendees.
-
----
-
-### 📜 Certifications
-
-- Introduction to Cybersecurity — Cisco Networking Academy (2025)
-- Introduction to Generative AI — Google Cloud (2024)
-
----
-
 <p align="center"><i>Open to backend engineering & secure software development roles.</i></p>
